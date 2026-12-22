@@ -1,0 +1,44 @@
+Put photos in this folder with EXACTLY these names (all .jpg, lowercase).
+The page shows a grey placeholder until the file exists.
+
+HERO / ABOUT
+  profile.jpg          - headshot for the top of the page (square or portrait)
+  about.jpg            - a photo of you at work (portrait, 4:5)
+
+SOCIAL CREATIVES  (portrait 4:5, e.g. 1080x1350 Instagram size)
+  post-1.jpg           - Immigration education post
+  post-2.jpg           - Employment permit creative
+  post-3.jpg           - Citizenship awareness content
+  post-4.jpg           - Carousel post, slide 1
+  post-5.jpg           - Service promotion campaign
+  post-6.jpg           - Brand awareness post
+  post-7.jpg           - Event / campaign creative
+  post-8.jpg           - LinkedIn post
+
+CASE STUDY 1 - immigration awareness
+  case1-final.jpg      - final creative (vertical 9:16, a video cover frame works)
+  case1-script.jpg     - script / storyboard (square)
+  case1-process.jpg    - production process (square)
+
+CASE STUDY 2 - promotional reel
+  case2-final.jpg      - reel cover (9:16)
+  case2-script.jpg     - campaign graphic (square)
+  case2-process.jpg    - ad creative (square)
+
+CASE STUDY 3 - personal project
+  case3-final.jpg      - final piece (9:16)
+  case3-script.jpg     - moodboard (square)
+  case3-process.jpg    - typography and colour exploration (square)
+
+RESULTS
+  insights-1.jpg       - analytics screenshot (4:5)
+  insights-2.jpg       - analytics screenshot (4:5)
+  insights-3.jpg       - analytics screenshot (4:5)
+
+Tips: export at 1080px wide or so, keep each under ~500 KB.
+If a photo is .png or .jpeg, rename it to .jpg or tell Claude and the HTML will be changed to match.
+
+VIDEOS do NOT go here. Open index.html, find "const VIDEOS = [" near the bottom,
+and paste one line per video with its link and view count, e.g.
+  { url: "https://www.instagram.com/reel/XXXX/", views: 11171, title: "Work Permit Offer", role: "Concept, shoot, edit" },
+Only videos with 10,000+ views are shown. Put a YouTube link in SHOWREEL = "" for the big showreel box.

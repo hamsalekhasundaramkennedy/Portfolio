@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamsalekha Sundaram | Digital Marketing & Creative Content</title>
+<meta name="description" content="Portfolio of Hamsalekha Sundaram, Digital Marketing & Creative Content Professional based in Ireland.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#142C4E; --blue:#3678B8; --ice:#E7EFF7; --off:#F6F7F9; --white:#FFFFFF;
+    --text:#2B3A4E; --muted:#5E6B7D; --radius:20px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);line-height:1.65;font-size:16px}
+  h1,h2,h3,h4{font-family:'DM Sans',sans-serif;color:var(--navy);line-height:1.15}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  section{padding:100px 0}
+  .alt{background:var(--off)}
+  .tint{background:var(--ice)}
+
+  /* ---------- Nav ---------- */
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e4e9f0}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{font-family:'DM Sans';font-weight:700;font-size:20px;color:var(--navy)}
+  .logo span{color:var(--blue)}
+  .links{display:flex;gap:30px;list-style:none}
+  .links a{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--navy);transition:color .2s}
+  .links a:hover{color:var(--blue)}
+  .burger{display:none;background:none;border:0;font-size:26px;color:var(--navy);cursor:pointer}
+
+  /* ---------- Shared ---------- */
+  .label{display:inline-flex;align-items:center;gap:10px;font-family:'DM Sans';font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:18px}
+  .label b{background:var(--navy);color:#fff;border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:.05em}
+  .h2{font-size:clamp(32px,4.4vw,52px);font-weight:700;margin-bottom:20px}
+  .lead{font-size:18px;color:var(--muted);max-width:720px}
+  .lead + .lead{margin-top:14px}
+  .btn{display:inline-block;padding:15px 30px;border-radius:999px;font-family:'DM Sans';font-weight:700;font-size:14px;letter-spacing:.06em;transition:transform .2s, box-shadow .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,44,78,.18)}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-ghost{border:2px solid var(--navy);color:var(--navy)}
+  .card{background:#fff;border-radius:var(--radius);padding:32px;box-shadow:0 4px 24px rgba(20,44,78,.06);border:1px solid #edf1f6}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  ul.ticks{list-style:none}
+  ul.ticks li{position:relative;padding-left:28px;margin-bottom:10px}
+  ul.ticks li::before{content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:50%;background:var(--ice);border:3px solid var(--blue)}
+
+  /* Media slots: an image placed on top hides the placeholder; if the image file is missing, the placeholder shows */
+  .media{position:relative;border-radius:var(--radius);overflow:hidden;background:linear-gradient(135deg,var(--ice),#cfe0f1);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;color:var(--navy);text-align:center;padding:20px}
+  .media img,.media video,.media iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;z-index:1}
+  .media .play{width:58px;height:58px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
+  .media small{font-family:'DM Sans';font-weight:500;font-size:14px}
+  .media.embed{padding:0;background:#0d1b30}
+  .r169{aspect-ratio:16/9}.r916{aspect-ratio:9/16}.r11{aspect-ratio:1/1}.r45{aspect-ratio:4/5}
+  .caption{margin-top:12px}
+  .caption h4{font-size:16px}
+  .caption p{font-size:14px;color:var(--muted)}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .meta span,.meta a{background:var(--ice);color:var(--blue);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600}
+  .meta a:hover{background:var(--blue);color:#fff}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:150px 0 0;background:radial-gradient(circle at 85% 20%,var(--ice) 0,rgba(231,239,247,0) 55%)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:center}
+  .hero h1{font-size:clamp(44px,6vw,76px);font-weight:700;letter-spacing:-.02em}
+  .hero .role{font-family:'DM Sans';font-size:20px;font-weight:500;color:var(--blue);margin:14px 0 26px}
+  .hero .tag{font-family:'DM Sans';font-size:clamp(22px,2.4vw,28px);font-weight:500;color:var(--navy);margin-bottom:18px}
+  .hero p.body{color:var(--muted);margin-bottom:14px;max-width:600px}
+  .hero .impact{font-family:'DM Sans';font-weight:700;font-size:22px;color:var(--blue);margin:24px 0 32px}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .photo{aspect-ratio:4/5;border-radius:200px 200px var(--radius) var(--radius);box-shadow:0 30px 60px rgba(20,44,78,.15)}
+  .marquee{margin-top:90px;background:var(--navy);color:#fff;overflow:hidden;padding:20px 0;white-space:nowrap}
+  .marquee-track{display:inline-flex;gap:48px;animation:scroll 28s linear infinite;font-family:'DM Sans';font-weight:500;letter-spacing:.14em;font-size:15px}
+  .marquee-track span::after{content:"✦";margin-left:48px;color:var(--blue)}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .about-grid p{margin-bottom:16px;color:var(--muted)}
+  .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+  .value{background:var(--ice);border-radius:16px;padding:22px;text-align:center}
+  .value .ic{font-size:26px;margin-bottom:6px}
+  .value h4{font-size:16px}
+  .drives{margin-top:36px}
+  .drives h3{font-size:22px;margin-bottom:16px}
+
+  /* ---------- Journey ---------- */
+  .timeline{position:relative;margin-top:50px;padding-left:34px}
+  .timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--blue),var(--ice))}
+  .tl-item{position:relative;margin-bottom:28px}
+  .tl-item::before{content:"";position:absolute;left:-34px;top:30px;width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--blue)}
+  .tl-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+  .tl-head h3{font-size:22px}
+  .tl-date{font-family:'DM Sans';font-weight:500;font-size:14px;color:var(--blue);background:var(--ice);padding:4px 14px;border-radius:999px;align-self:flex-start}
+  .tl-co{color:var(--muted);font-weight:500;margin-bottom:14px}
+  .tl-item ul.ticks li{font-size:15px}
+
+  /* ---------- Expertise ---------- */
+  .skill-card .num{font-family:'DM Sans';font-weight:700;font-size:38px;color:var(--ice);-webkit-text-stroke:1.5px var(--blue);margin-bottom:10px}
+  .skill-card h3{font-size:20px;margin-bottom:16px}
+  .skill-card li{font-size:15px}
+
+  /* ---------- Tools ---------- */
+  .tool-cat{margin-bottom:6px;font-family:'DM Sans';font-weight:700;color:var(--navy);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .chip{background:#fff;border:1px solid #dbe5f0;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:500;color:var(--navy)}
+  .chip.pro{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .tools-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:start}
+
+  /* ---------- Showreel ---------- */
+  .reel-main{margin:44px 0 24px}
+
+  /* ---------- Process ---------- */
+  .approach{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:26px 0 44px}
+  .approach span{background:#fff;border:1px solid #dbe5f0;border-radius:999px;padding:10px 20px;font-family:'DM Sans';font-weight:500;color:var(--navy);font-size:15px}
+  .approach i{color:var(--blue);font-style:normal;font-weight:700}
+  .step .n{font-family:'DM Sans';font-weight:700;color:var(--blue);font-size:15px;letter-spacing:.1em;margin-bottom:8px}
+  .step h3{font-size:19px;margin-bottom:8px}
+  .step p{font-size:15px;color:var(--muted)}
+
+  /* ---------- Calendar table ---------- */
+  .cal{width:100%;border-collapse:separate;border-spacing:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 24px rgba(20,44,78,.06)}
+  .cal th{background:var(--navy);color:#fff;font-family:'DM Sans';font-weight:500;text-align:left;padding:16px 20px;font-size:14px;letter-spacing:.06em}
+  .cal td{background:#fff;padding:16px 20px;border-bottom:1px solid #edf1f6;font-size:15px}
+  .cal tr:last-child td{border-bottom:0}
+  .pill{display:inline-block;background:var(--ice);color:var(--blue);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
+
+  /* ---------- Case studies ---------- */
+  .case{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:start;margin-top:50px}
+  .case + .case{padding-top:50px;border-top:1px solid #dbe5f0}
+  .case-media{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .case .tagline{font-family:'DM Sans';font-weight:500;color:var(--blue);font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+  .case h3{font-size:28px;margin-bottom:18px}
+  .case-blocks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .case-blocks .card{padding:22px}
+  .case-blocks h4{font-size:15px;color:var(--blue);margin-bottom:8px;letter-spacing:.04em}
+  .case-blocks p,.case-blocks li{font-size:14.5px;color:var(--muted)}
+  .case-blocks ul.ticks li{margin-bottom:6px;padding-left:22px}
+  .case-blocks ul.ticks li::before{width:10px;height:10px;border-width:2px;top:9px}
+
+  /* ---------- Results ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:44px 0 16px}
+  .stat{background:linear-gradient(150deg,var(--navy),#1f4677);color:#fff;border-radius:var(--radius);padding:30px 24px}
+  .stat .big{font-family:'DM Sans';font-weight:700;font-size:46px;line-height:1}
+  .stat p{font-size:14px;opacity:.85;margin-top:10px}
+  .note{font-size:13.5px;color:var(--muted);margin-bottom:44px}
+
+  /* ---------- Contact ---------- */
+  .contact{background:linear-gradient(140deg,var(--navy) 0%,#1d4272 60%,var(--blue) 130%);color:#fff;text-align:center}
+  .contact h2{color:#fff;font-size:clamp(36px,5vw,62px);margin-bottom:20px}
+  .contact p{opacity:.85;max-width:640px;margin:0 auto 14px}
+  .contact-info{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin:36px 0}
+  .contact-info a,.contact-info span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:12px 22px;border-radius:999px;font-size:15px}
+  .contact .btn-primary{background:#fff;color:var(--navy)}
+  footer{background:var(--navy);color:rgba(255,255,255,.6);text-align:center;padding:24px;font-size:13px;border-top:1px solid rgba(255,255,255,.1)}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .hero-grid,.about-grid,.tools-grid,.case{grid-template-columns:1fr}
+    .grid-4,.stats{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .photo{max-width:420px}
+  }
+  @media (max-width:760px){
+    section{padding:72px 0}
+    .links{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 24px 20px;border-bottom:1px solid #e4e9f0}
+    .links.open{display:flex}
+    .links li a{display:block;padding:12px 0}
+    .burger{display:block}
+    .grid-2,.grid-3,.case-blocks,.values{grid-template-columns:1fr}
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .marquee-track{animation:none}.reveal{opacity:1;transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<nav>
+  <div class="wrap">
+    <a href="#home" class="logo">Hamsalekha<span>.</span></a>
+    <button class="burger" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <ul class="links">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#expertise">EXPERTISE</a></li>
+      <li><a href="#work">WORK</a></li>
+      <li><a href="#case-studies">CASE STUDIES</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= 01 HOME ================= -->
+<header class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Hamsalekha Sundaram</h1>
+      <p class="role">Digital Marketing &amp; Creative Content Professional</p>
+      <p class="tag">Turning creative ideas into meaningful digital experiences.</p>
+      <p class="body">I combine marketing strategy, creative storytelling and content creation to help brands communicate better, connect with their audiences and build a stronger digital presence.</p>
+      <p class="body">From social media campaigns and content planning to engaging videos and visual design, I enjoy bringing ideas to life.</p>
+      <p class="impact">Strategy. Creativity. Impact.</p>
+      <div class="ctas">
+        <a href="#work" class="btn btn-primary">EXPLORE MY WORK</a>
+        <a href="#contact" class="btn btn-ghost">LET'S CONNECT</a>
+      </div>
+    </div>
+    <div class="media photo">
+      <img src="images/profile.jpg" alt="Hamsalekha Sundaram" onerror="this.remove()">
+      <div class="play">👤</div><small>Add images/profile.jpg</small>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>CONTENT STRATEGY</span><span>VIDEO EDITING</span><span>SOCIAL MEDIA</span><span>CREATIVE DESIGN</span>
+      <span>CONTENT STRATEGY</span><span>VIDEO EDITING</span><span>SOCIAL MEDIA</span><span>CREATIVE DESIGN</span>
+      <span>CONTENT STRATEGY</span><span>VIDEO EDITING</span><span>SOCIAL MEDIA</span><span>CREATIVE DESIGN</span>
+      <span>CONTENT STRATEGY</span><span>VIDEO EDITING</span><span>SOCIAL MEDIA</span><span>CREATIVE DESIGN</span>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 02 ABOUT ================= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="media r45">
+        <img src="images/about.jpg" alt="Hamsalekha at work" loading="lazy" onerror="this.remove()">
+        <div class="play">📷</div><small>Add images/about.jpg</small>
+      </div>
+      <div class="values">
+        <div class="value"><div class="ic">💡</div><h4>Creativity</h4></div>
+        <div class="value"><div class="ic">🎯</div><h4>Strategy</h4></div>
+        <div class="value"><div class="ic">📚</div><h4>Learning</h4></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="label"><b>02</b> About Me</div>
+      <h2 class="h2">A Little About Me</h2>
+      <p>I'm a creative and marketing-focused professional with an interest in building meaningful digital experiences through content, storytelling and visual communication.</p>
+      <p>I enjoy exploring how creativity and marketing work together to help businesses reach the right audience. Over 4+ years across Ireland, the UK and India, I've worked with digital news media, B2B and service-based businesses.</p>
+      <p>My experience includes developing social media content, creating promotional campaigns, writing engaging content, editing short-form videos and designing visual assets for digital platforms.</p>
+      <p>I believe effective marketing is not just about creating something visually appealing. It's about understanding the audience, communicating the right message and delivering content with a clear purpose.</p>
+      <div class="drives">
+        <h3>What Drives Me</h3>
+        <ul class="ticks">
+          <li>Turning ideas into engaging content.</li>
+          <li>Exploring creative ways to communicate a message.</li>
+          <li>Understanding audience behaviour and digital trends.</li>
+          <li>Combining creativity with strategic thinking.</li>
+          <li>Continuously learning and improving my skills.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 JOURNEY ================= -->
+<section class="alt" id="journey">
+  <div class="wrap">
+    <div class="label reveal"><b>03</b> My Journey</div>
+    <h2 class="h2 reveal">Professional Experience</h2>
+    <div class="timeline">
+
+      <div class="tl-item card reveal">
+        <div class="tl-head"><h3>Social Media Executive</h3><span class="tl-date">Jun 2026 – Present</span></div>
+        <p class="tl-co">Abbey Blue Group · Ireland</p>
+        <ul class="ticks">
+          <li>Developing social media content ideas, concepts and campaign materials across Instagram, Facebook, LinkedIn, TikTok and YouTube.</li>
+          <li>Researching topics and identifying relevant content opportunities.</li>
+          <li>Writing scripts, captions, hooks and promotional messaging.</li>
+          <li>Creating and editing short-form video with motion graphics, animated captions and visual storytelling.</li>
+          <li>Running Meta lead ad campaigns and planning campaigns and events from concept to launch.</li>
+          <li>Building performance reports from Zoho Social and Meta Business Suite to guide content and budget decisions.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item card reveal">
+        <div class="tl-head"><h3>Sales Assistant</h3><span class="tl-date">Aug 2025 – Jun 2026</span></div>
+        <p class="tl-co">Choice Store · Gorey, Ireland</p>
+        <ul class="ticks">
+          <li>Represented the brand on the shop floor and supported in-store promotions and campaigns.</li>
+          <li>Shared feedback on customer behaviour and preferences to inform promotional activity.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item card reveal">
+        <div class="tl-head"><h3>Digital Marketing Executive</h3><span class="tl-date">May 2024 – Apr 2025</span></div>
+        <p class="tl-co">Bright Horizon Service Limited · Ilford, United Kingdom</p>
+        <ul class="ticks">
+          <li>Planned and executed digital campaigns across Facebook, Instagram and Google for lead generation and brand visibility.</li>
+          <li>Created and scheduled social content, increasing audience engagement and enquiry rates by 25%.</li>
+          <li>Managed Meta Ads and Google Ads, optimising creatives, audiences and budgets.</li>
+          <li>Worked with clients, design and content teams to keep strategy and branding aligned.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item card reveal">
+        <div class="tl-head"><h3>Marketing &amp; Client Communications Executive</h3><span class="tl-date">May 2021 – Feb 2023</span></div>
+        <p class="tl-co">Oneindia Tamil · Bangalore, India</p>
+        <ul class="ticks">
+          <li>Managed social media for a Tamil-language online news platform.</li>
+          <li>Turned breaking and trending stories into timely social posts with the editorial team.</li>
+          <li>Adapted headlines and visuals to drive clicks, readership and website traffic.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item card reveal">
+        <div class="tl-head"><h3>M.Sc. Electronic Media</h3><span class="tl-date">2016 – 2021</span></div>
+        <p class="tl-co">Anna University · Chennai, India</p>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-top:10px;background:var(--ice);box-shadow:none;border:0">
+      <h3 style="font-size:20px;margin-bottom:8px">Beyond Professional Work</h3>
+      <p style="color:var(--muted)">I also explore independent creative projects, experiment with content formats and develop new ideas to strengthen my marketing and design skills.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 EXPERTISE ================= -->
+<section id="expertise">
+  <div class="wrap">
+    <div class="label reveal"><b>04</b> Skills &amp; Expertise</div>
+    <h2 class="h2 reveal">What I Bring to a Team</h2>
+    <p class="lead reveal">A mix of marketing thinking and hands-on creative production, so ideas don't just get planned, they get made.</p>
+    <div class="grid-4" style="margin-top:44px">
+      <div class="card skill-card reveal"><div class="num">01</div><h3>Digital Marketing</h3>
+        <ul class="ticks"><li>Social media marketing</li><li>Content marketing</li><li>Campaign planning</li><li>Paid social &amp; lead ads</li><li>Brand awareness</li></ul></div>
+      <div class="card skill-card reveal"><div class="num">02</div><h3>Content Strategy</h3>
+        <ul class="ticks"><li>Content calendars</li><li>Content pillars</li><li>Scriptwriting</li><li>Copywriting</li><li>Creative concepts</li></ul></div>
+      <div class="card skill-card reveal"><div class="num">03</div><h3>Creative Production</h3>
+        <ul class="ticks"><li>Video editing</li><li>Reels &amp; short-form video</li><li>Motion graphics</li><li>Graphic design</li><li>Visual storytelling</li></ul></div>
+      <div class="card skill-card reveal"><div class="num">04</div><h3>Social Media Management</h3>
+        <ul class="ticks"><li>Platform-specific content</li><li>Community engagement</li><li>Scheduling</li><li>Performance monitoring</li><li>Content optimisation</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 TOOLS ================= -->
+<section class="tint" id="tools">
+  <div class="wrap tools-grid">
+    <div class="reveal">
+      <div class="label"><b>05</b> Tools &amp; Technologies</div>
+      <h2 class="h2">Tools That Bring Ideas to Life</h2>
+      <p class="lead">I use a combination of creative, marketing and productivity tools to plan, develop and deliver digital content.</p>
+      <p class="lead">From designing visual assets to editing videos and organising content campaigns, I continuously explore tools that improve my creative workflow.</p>
+    </div>
+    <div class="reveal">
+      <p class="tool-cat">Design</p>
+      <div class="chips"><span class="chip pro">Canva</span><span class="chip">Adobe Photoshop</span><span class="chip">Adobe Illustrator</span></div>
+      <p class="tool-cat">Video</p>
+      <div class="chips"><span class="chip pro">CapCut</span><span class="chip">Adobe Premiere Pro</span><span class="chip">HeyGen</span></div>
+      <p class="tool-cat">Marketing &amp; Ads</p>
+      <div class="chips"><span class="chip pro">Meta Business Suite</span><span class="chip">Meta Ads Manager</span><span class="chip">Zoho Social</span><span class="chip">Google Ads</span><span class="chip">LinkedIn Ads</span></div>
+      <p class="tool-cat">Analytics</p>
+      <div class="chips"><span class="chip">Meta Insights</span><span class="chip">Meta Leads Center</span><span class="chip">Google Analytics</span></div>
+      <p class="tool-cat">AI &amp; Planning</p>
+      <div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Excel</span><span class="chip">Google Workspace</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 FEATURED WORK ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="label reveal"><b>06</b> Featured Work</div>
+    <h2 class="h2 reveal">Creativity in Action</h2>
+    <p class="lead reveal">A collection of ideas, visuals and stories brought to life through content creation, design and video editing. These are some of my best-performing videos across different digital platforms.</p>
+
+    <!-- Filled automatically from SHOWREEL in the script below -->
+    <div id="showreel" class="media r169 reel-main reveal"><div class="play">▶</div><small>30–45 second showreel</small></div>
+
+    <!-- Filled automatically with your top 4 videos (10K+ views) -->
+    <div class="grid-4" id="top-videos">
+      <div class="reveal"><div class="media r916"><div class="play">▶</div><small>Top video 1</small></div></div>
+      <div class="reveal"><div class="media r916"><div class="play">▶</div><small>Top video 2</small></div></div>
+      <div class="reveal"><div class="media r916"><div class="play">▶</div><small>Top video 3</small></div></div>
+      <div class="reveal"><div class="media r916"><div class="play">▶</div><small>Top video 4</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 SOCIAL MEDIA PROJECTS ================= -->
+<section class="alt" id="social">
+  <div class="wrap">
+    <div class="label reveal"><b>07</b> Social Media Marketing</div>
+    <h2 class="h2 reveal">Content That Informs, Engages and Connects</h2>
+    <p class="lead reveal">I work on social media content that combines relevant messaging, creative presentation and platform-specific formats: educational content, promotional campaigns, brand awareness posts, reels, carousels and campaign communication.</p>
+    <div class="approach reveal">
+      <span>Understand the audience</span><i>→</i><span>Develop the idea</span><i>→</i><span>Create the content</span><i>→</i><span>Publish</span><i>→</i><span>Review performance</span>
+    </div>
+    <div class="grid-4">
+      <div class="reveal"><div class="media r45"><img src="images/post-1.jpg" alt="Immigration education post" loading="lazy" onerror="this.remove()"><small>Immigration education post</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-2.jpg" alt="Employment permit creative" loading="lazy" onerror="this.remove()"><small>Employment permit creative</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-3.jpg" alt="Citizenship awareness content" loading="lazy" onerror="this.remove()"><small>Citizenship awareness content</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-4.jpg" alt="Carousel post, first slide" loading="lazy" onerror="this.remove()"><small>Carousel post – slide 1</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-5.jpg" alt="Service promotion campaign" loading="lazy" onerror="this.remove()"><small>Service promotion campaign</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-6.jpg" alt="Brand awareness post" loading="lazy" onerror="this.remove()"><small>Brand awareness post</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-7.jpg" alt="Event and campaign creative" loading="lazy" onerror="this.remove()"><small>Event / campaign creative</small></div></div>
+      <div class="reveal"><div class="media r45"><img src="images/post-8.jpg" alt="LinkedIn post" loading="lazy" onerror="this.remove()"><small>LinkedIn post</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 VIDEO ================= -->
+<section id="video">
+  <div class="wrap">
+    <div class="label reveal"><b>08</b> Video Editing &amp; Content Creation</div>
+    <h2 class="h2 reveal">Stories Through Motion</h2>
+    <p class="lead reveal">I enjoy transforming ideas and raw footage into engaging video content. My approach focuses on storytelling, pacing, visual consistency and audience engagement.</p>
+    <div class="grid-4" style="margin:44px 0 50px">
+      <div class="card step reveal"><div class="n">01</div><h3>Concept &amp; Script</h3><p>Developing the idea, identifying the hook and structuring the message.</p></div>
+      <div class="card step reveal"><div class="n">02</div><h3>Editing &amp; Storytelling</h3><p>Working with footage, transitions, pacing and visual flow.</p></div>
+      <div class="card step reveal"><div class="n">03</div><h3>Motion Graphics</h3><p>Adding animated captions, text elements, icons and supporting visuals.</p></div>
+      <div class="card step reveal"><div class="n">04</div><h3>Final Delivery</h3><p>Refining the edit and preparing it for each social platform.</p></div>
+    </div>
+    <!-- Filled automatically with your next 4 videos (10K+ views); hidden if there are none -->
+    <div class="grid-4" id="more-videos"></div>
+  </div>
+</section>
+
+<!-- ================= 09 STRATEGY ================= -->
+<section class="tint" id="strategy">
+  <div class="wrap grid-2" style="align-items:start;gap:60px">
+    <div class="reveal">
+      <div class="label"><b>09</b> Campaign Strategy</div>
+      <h2 class="h2">Behind Every Good Campaign Is a Strategy</h2>
+      <p class="lead">Good content starts with understanding the audience and having a clear purpose. I plan content that aligns with brand objectives, communicates relevant messages and stays consistent across platforms.</p>
+      <h3 style="font-size:20px;margin:30px 0 14px">What Goes Into My Planning?</h3>
+      <ul class="ticks">
+        <li>Understanding business objectives</li><li>Identifying target audiences</li><li>Researching content opportunities</li>
+        <li>Developing content pillars</li><li>Planning monthly content calendars</li><li>Creating campaign themes</li><li>Reviewing content performance</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <p class="tool-cat" style="margin-bottom:14px">Sample monthly content plan</p>
+      <table class="cal">
+        <thead><tr><th>Week</th><th>Content type</th><th>Objective</th></tr></thead>
+        <tbody>
+          <tr><td>Week 1</td><td>Educational reel</td><td><span class="pill">Awareness</span></td></tr>
+          <tr><td>Week 2</td><td>Carousel</td><td><span class="pill">Information</span></td></tr>
+          <tr><td>Week 3</td><td>Promotional reel</td><td><span class="pill">Enquiries</span></td></tr>
+          <tr><td>Week 4</td><td>Testimonial</td><td><span class="pill">Trust</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 10 CASE STUDIES ================= -->
+<section id="case-studies">
+  <div class="wrap">
+    <div class="label reveal"><b>10</b> Featured Case Studies</div>
+    <h2 class="h2 reveal">The Thinking Behind the Work</h2>
+    <p class="lead reveal">Not just the final designs, but the challenge, the approach and what came out of it.</p>
+
+    <!-- CASE 1 -->
+    <div class="case reveal">
+      <div class="case-media">
+        <div class="media r916" style="grid-row:span 2"><img src="images/case1-final.jpg" alt="Final immigration awareness creative" loading="lazy" onerror="this.remove()"><div class="play">▶</div><small>Final creative</small></div>
+        <div class="media r11"><img src="images/case1-script.jpg" alt="Script and storyboard" loading="lazy" onerror="this.remove()"><small>Script / storyboard</small></div>
+        <div class="media r11"><img src="images/case1-process.jpg" alt="Production process" loading="lazy" onerror="this.remove()"><small>Production process</small></div>
+      </div>
+      <div>
+        <p class="tagline">Abbey Blue Group</p>
+        <h3>Immigration Awareness Campaign</h3>
+        <div class="case-blocks">
+          <div class="card"><h4>CHALLENGE</h4><p>Communicate immigration-related information in an engaging, easy-to-understand way.</p></div>
+          <div class="card"><h4>APPROACH</h4><ul class="ticks"><li>Topic research and ideation</li><li>Scriptwriting and creative hooks</li><li>Video editing and motion graphics</li><li>Captions and promotional messaging</li></ul></div>
+          <div class="card"><h4>DELIVERABLES</h4><p>Educational reels, awareness content, promotional creatives and carousel posts.</p></div>
+          <div class="card"><h4>RESULTS</h4><p>Part of a content programme that grew the brand's combined views and reach by 207% and engagement by 44% in four months.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 2 -->
+    <div class="case reveal">
+      <div class="case-media">
+        <div class="media r916" style="grid-row:span 2"><img src="images/case2-final.jpg" alt="Promotional reel cover" loading="lazy" onerror="this.remove()"><div class="play">▶</div><small>Promotional reel</small></div>
+        <div class="media r11"><img src="images/case2-script.jpg" alt="Campaign graphic" loading="lazy" onerror="this.remove()"><small>Campaign graphic</small></div>
+        <div class="media r11"><img src="images/case2-process.jpg" alt="Ad creative" loading="lazy" onerror="this.remove()"><small>Ad creative</small></div>
+      </div>
+      <div>
+        <p class="tagline">Bright Horizon Service Limited</p>
+        <h3>Lead Generation &amp; Promotional Campaign</h3>
+        <div class="case-blocks">
+          <div class="card"><h4>CHALLENGE</h4><p>Promote a service business's offer and encourage potential customers to get in touch.</p></div>
+          <div class="card"><h4>APPROACH</h4><ul class="ticks"><li>Campaign messaging</li><li>Creative concept development</li><li>Social visual design</li><li>Meta and Google Ads optimisation</li></ul></div>
+          <div class="card"><h4>DELIVERABLES</h4><p>Promotional content, campaign graphics, ad creatives and social captions.</p></div>
+          <div class="card"><h4>RESULTS</h4><p>Audience engagement and enquiry rates increased by 25%.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 3 -->
+    <div class="case reveal">
+      <div class="case-media">
+        <div class="media r916" style="grid-row:span 2"><img src="images/case3-final.jpg" alt="Final personal project piece" loading="lazy" onerror="this.remove()"><div class="play">▶</div><small>Final piece</small></div>
+        <div class="media r11"><img src="images/case3-script.jpg" alt="Moodboard" loading="lazy" onerror="this.remove()"><small>Moodboard</small></div>
+        <div class="media r11"><img src="images/case3-process.jpg" alt="Typography and colour exploration" loading="lazy" onerror="this.remove()"><small>Type &amp; colour</small></div>
+      </div>
+      <div>
+        <p class="tagline">Personal Project</p>
+        <h3>Creative Storytelling Experiment</h3>
+        <div class="case-blocks">
+          <div class="card"><h4>CHALLENGE</h4><p>Experiment with creative storytelling and develop a distinctive visual style.</p></div>
+          <div class="card"><h4>APPROACH</h4><ul class="ticks"><li>Independent concept</li><li>Research and visual references</li><li>Design and video editing</li><li>Typography and colour</li></ul></div>
+          <div class="card"><h4>DELIVERABLES</h4><p>A self-initiated short-form video and visual identity project.</p></div>
+          <!-- EDIT: replace with what you actually learned -->
+          <div class="card"><h4>WHAT I LEARNED</h4><p>How to take an idea from a blank page to a finished piece without a brief, and how consistent type, colour and pacing make a story feel like one voice.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 11 RESULTS ================= -->
+<section class="alt" id="results">
+  <div class="wrap">
+    <div class="label reveal"><b>11</b> Results &amp; Recognition</div>
+    <h2 class="h2 reveal">The Impact Behind the Work</h2>
+    <p class="lead reveal">Creative work becomes more meaningful when it contributes to a clear objective. I learn from performance, study audience responses and keep improving the content.</p>
+    <div class="stats">
+      <div class="stat reveal"><div class="big">+207%</div><p>Combined views and reach</p></div>
+      <div class="stat reveal"><div class="big">+305%</div><p>Facebook views</p></div>
+      <div class="stat reveal"><div class="big">+225%</div><p>TikTok engagement</p></div>
+      <div class="stat reveal"><div class="big">+151%</div><p>LinkedIn engagement, fully organic</p></div>
+      <div class="stat reveal"><div class="big">+141%</div><p>YouTube views</p></div>
+      <div class="stat reveal"><div class="big">+107%</div><p>Instagram reach</p></div>
+      <div class="stat reveal"><div class="big">+44%</div><p>Total engagement</p></div>
+      <div class="stat reveal"><div class="big">+25%</div><p>Engagement &amp; enquiry rates (Bright Horizon)</p></div>
+    </div>
+    <p class="note reveal">Unless noted, figures are from Abbey Blue Group's social channels over four months, compared with the previous period.</p>
+
+    <div class="grid-3">
+      <div class="media r45 reveal"><img src="images/insights-1.jpg" alt="Analytics screenshot" loading="lazy" onerror="this.remove()"><small>Insights screenshot</small></div>
+      <div class="media r45 reveal"><img src="images/insights-2.jpg" alt="Analytics screenshot" loading="lazy" onerror="this.remove()"><small>Insights screenshot</small></div>
+      <div class="media r45 reveal"><img src="images/insights-3.jpg" alt="Analytics screenshot" loading="lazy" onerror="this.remove()"><small>Insights screenshot</small></div>
+    </div>
+
+    <!-- TESTIMONIALS: un-comment and add genuine feedback from managers, colleagues or clients
+    <div class="grid-2" style="margin-top:28px">
+      <div class="card"><p>"Quote goes here."</p><p style="margin-top:12px;font-weight:600;color:var(--navy)">Name, Job title, Company</p></div>
+      <div class="card"><p>"Quote goes here."</p><p style="margin-top:12px;font-weight:600;color:var(--navy)">Name, Job title, Company</p></div>
+    </div>
+    -->
+  </div>
+</section>
+
+<!-- ================= 12 CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <div class="label" style="color:#9cc3ea"><b style="background:#fff;color:var(--navy)">12</b> Contact</div>
+    <h2>Let's Create Something Meaningful.</h2>
+    <p>Have a project, opportunity or creative idea in mind?</p>
+    <p>I'm always interested in connecting with people and businesses who value creativity, strategic thinking and meaningful digital communication. Whether it's digital marketing, content creation, social media or creative projects, I'd love to hear from you.</p>
+    <div class="contact-info">
+      <a href="mailto:hamsalekha.sundaramkennedy@outlook.com">✉ hamsalekha.sundaramkennedy@outlook.com</a>
+      <!-- EDIT: replace # with your LinkedIn profile URL -->
+      <a href="https://www.linkedin.com/in/hamsalekha-sundaramkennedy/" target="_blank" rel="noopener">in LinkedIn</a>
+      <span>📍 Ireland</span>
+    </div>
+    <a href="mailto:hamsalekha.sundaramkennedy@outlook.com" class="btn btn-primary">GET IN TOUCH</a>
+  </div>
+</section>
+
+<footer>© 2026 Hamsalekha Sundaram · Digital Marketing &amp; Creative Content Professional</footer>
+
+<script>
+/* =====================================================================
+   YOUR VIDEOS: the only part you need to edit
+   Paste the full link of each video (Instagram, TikTok, YouTube,
+   Facebook or LinkedIn) and its view count. Only videos with
+   MIN_VIEWS or more are shown, sorted with the most-viewed first.
+   The top 4 appear under "Featured Work", the next 4 under "Video Editing".
+   ===================================================================== */
+const MIN_VIEWS = 10000;
+
+// Optional: link to a showreel you've uploaded (YouTube works best). Leave "" to keep the placeholder.
+const SHOWREEL = "";
+
+const VIDEOS = [
+  // { url: "https://www.instagram.com/reel/DfmDSk7DegD/", views: 11171, title: "Work Permit Offer - Promo Reel", role: "Concept, script, shoot, edit, motion graphics, captions" },
+  // { url: "https://www.tiktok.com/@abbeybluegroup/video/7714991473577528615?_r=1&_t=ZN-9CKnZ7jCHSw", views: 20600, title: "General Services - Promo Reel", role: "Concept, Script, shoot, edit, motion graphics, captions" },
+  // { url: "https://www.youtube.com/shorts/W8Xbta9s2Hc", views: 14000, title: "Halloween at office", role: "concept, shoot, Edit, captions" },
+  // { url: "https://www.instagram.com/reel/DfIOXrqjVOx/", views: 34180, title: "Trick or treating at office", role: "Concept,shoot, edit, captions" },
+];
+
+/* ---------- No need to edit below this line ---------- */
+function platformOf(url){
+  const h = new URL(url).hostname.replace(/^(www|m)\./,'');
+  if (h === 'youtu.be' || h.endsWith('youtube.com')) return 'YouTube';
+  if (h.endsWith('instagram.com')) return 'Instagram';
+  if (h.endsWith('tiktok.com')) return 'TikTok';
+  if (h.endsWith('facebook.com') || h === 'fb.watch') return 'Facebook';
+  if (h.endsWith('linkedin.com')) return 'LinkedIn';
+  return null;
+}
+function embedSrc(url){
+  try {
+    const u = new URL(url), p = platformOf(url);
+    const parts = u.pathname.split('/').filter(Boolean);
+    if (p === 'YouTube') {
+      const id = u.hostname.includes('youtu.be') ? parts[0] : (u.searchParams.get('v') || parts[parts.length-1]);
+      return 'https://www.youtube.com/embed/' + id + '?rel=0';
+    }
+    if (p === 'Instagram') {
+      const i = parts.findIndex(x => ['reel','reels','p','tv'].includes(x));
+      if (i > -1 && parts[i+1]) return 'https://www.instagram.com/' + (parts[i]==='reels'?'reel':parts[i]) + '/' + parts[i+1] + '/embed';
+    }
+    if (p === 'TikTok') {
+      const m = u.pathname.match(/video\/(\d+)/);
+      if (m) return 'https://www.tiktok.com/player/v1/' + m[1] + '?description=0&music_info=0';
+    }
+    if (p === 'Facebook') return 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(url) + '&show_text=false';
+    if (p === 'LinkedIn') {
+      const urn = url.match(/urn:li:(activity|share|ugcPost):\d+/);
+      const act = url.match(/activity-(\d+)/);
+      if (urn) return 'https://www.linkedin.com/embed/feed/update/' + urn[0];
+      if (act) return 'https://www.linkedin.com/embed/feed/update/urn:li:activity:' + act[1];
+    }
+  } catch(e) {}
+  return null;
+}
+function fmtViews(n){ return n >= 1e6 ? (n/1e6).toFixed(1).replace('.0','') + 'M' : n >= 1e3 ? (n/1e3).toFixed(1).replace('.0','') + 'K' : n; }
+function esc(s){ return String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function tile(v){
+  const src = embedSrc(v.url), p = platformOf(v.url);
+  return `<div class="reveal in">
+    <div class="media r916 embed"><iframe src="${src}" title="${esc(v.title)}" loading="lazy"
+      allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen scrolling="no"></iframe></div>
+    <div class="caption"><h4>${esc(v.title)}</h4>${v.role ? `<p>My role: ${esc(v.role)}</p>` : ''}
+      <div class="meta"><span>${fmtViews(v.views)} views</span><a href="${esc(v.url)}" target="_blank" rel="noopener">Watch on ${p} ↗</a></div>
+    </div></div>`;
+}
+
+(function renderVideos(){
+  const list = VIDEOS
+    .filter(v => v && v.url && Number(v.views) >= MIN_VIEWS && embedSrc(v.url))
+    .sort((a,b) => b.views - a.views);
+  const top = document.getElementById('top-videos'), more = document.getElementById('more-videos');
+  if (list.length) top.innerHTML = list.slice(0,4).map(tile).join('');
+  const rest = list.slice(4,8);
+  if (rest.length) more.innerHTML = rest.map(tile).join(''); else more.style.display = 'none';
+
+  const reelSrc = SHOWREEL && embedSrc(SHOWREEL);
+  if (reelSrc) {
+    const box = document.getElementById('showreel');
+    box.classList.add('embed');
+    box.innerHTML = `<iframe src="${reelSrc}" title="Showreel" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  }
+})();
+
+// Fade sections in as you scroll
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
+// Close mobile menu after tapping a link
+document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => document.querySelector('.links').classList.remove('open')));
+</script>
+</body>
+</html>
