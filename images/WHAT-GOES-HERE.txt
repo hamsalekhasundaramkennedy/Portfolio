@@ -2,18 +2,18 @@ Put photos in this folder with EXACTLY these names (all .jpg, lowercase).
 The page shows a grey placeholder until the file exists.
 
 HERO / ABOUT
-  profile.jpg          - headshot for the top of the page (square or portrait)
+  profile.jpg (DONE)   - headshot for the top of the page (square or portrait)
   about.jpg            - a photo of you at work (portrait, 4:5)
 
 SOCIAL CREATIVES  (portrait 4:5, e.g. 1080x1350 Instagram size)
-  post-1.jpg           - Immigration education post
-  post-2.jpg           - Employment permit creative
-  post-3.jpg           - Citizenship awareness content
-  post-4.jpg           - Carousel post, slide 1
-  post-5.jpg           - Service promotion campaign
-  post-6.jpg           - Brand awareness post
-  post-7.jpg           - Event / campaign creative
-  post-8.jpg           - LinkedIn post
+  post-1.jpg (DONE)    - Immigration education post
+  post-2.jpg (DONE)    - Employment permit creative
+  post-3.jpg (DONE)    - Citizenship awareness content
+  post-4.jpg (DONE)    - Carousel post, slide 1
+  post-5.jpg (DONE)    - Service promotion campaign
+  post-6.jpg (DONE)    - Brand awareness post
+  post-7.jpg           - Year-end offer creative (DONE)
+  post-8.jpg           - Shelf company offer (DONE)
 
 CASE STUDY 1 - immigration awareness
   case1-final.jpg      - final creative (vertical 9:16, a video cover frame works)
@@ -25,7 +25,7 @@ CASE STUDY 2 - promotional reel
   case2-script.jpg     - campaign graphic (square)
   case2-process.jpg    - ad creative (square)
 
-CASE STUDY 3 - personal project
+CASE STUDY 3 - Shine Tutor (DONE from the PDF)
   case3-final.jpg      - final piece (9:16)
   case3-script.jpg     - moodboard (square)
   case3-process.jpg    - typography and colour exploration (square)
