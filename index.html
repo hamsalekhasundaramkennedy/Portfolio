@@ -116,6 +116,8 @@
 
   /* ---------- Showreel ---------- */
   .reel-main{margin:44px 0 24px}
+  .reel-vertical{max-width:400px;margin-left:auto;margin-right:auto}
+  .media video{background:#000}
 
   /* ---------- Process ---------- */
   .approach{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:26px 0 44px}
@@ -491,18 +493,18 @@
     <!-- CASE 2 -->
     <div class="case reveal">
       <div class="case-media">
-        <div class="media r916" style="grid-row:span 2"><img src="images/case2-final.jpg" alt="Promotional reel cover" loading="lazy" onerror="this.remove()"><div class="play">▶</div><small>Promotional reel</small></div>
-        <div class="media r11"><img src="images/case2-script.jpg" alt="Campaign graphic" loading="lazy" onerror="this.remove()"><small>Campaign graphic</small></div>
-        <div class="media r11"><img src="images/case2-process.jpg" alt="Ad creative" loading="lazy" onerror="this.remove()"><small>Ad creative</small></div>
+        <div class="media r916" style="grid-row:span 2"><img src="images/case2-final.jpg" alt="Multilingual video ad" loading="lazy" onerror="this.remove()"><div class="play">▶</div><small>Video ad (one of six)</small></div>
+        <div class="media r11"><img src="images/case2-script.jpg" alt="Ad creative" loading="lazy" onerror="this.remove()"><small>Ad creative</small></div>
+        <div class="media r11"><img src="images/case2-process.jpg" alt="Lead form" loading="lazy" onerror="this.remove()"><small>Lead form</small></div>
       </div>
       <div>
-        <p class="tagline">Bright Horizon Service Limited</p>
-        <h3>Lead Generation &amp; Promotional Campaign</h3>
+        <p class="tagline">Abbey Blue Group</p>
+        <h3>Multilingual Lead Generation Campaign</h3>
         <div class="case-blocks">
-          <div class="card"><h4>CHALLENGE</h4><p>Promote a service business's offer and encourage potential customers to get in touch.</p></div>
-          <div class="card"><h4>APPROACH</h4><ul class="ticks"><li>Campaign messaging</li><li>Creative concept development</li><li>Social visual design</li><li>Meta and Google Ads optimisation</li></ul></div>
-          <div class="card"><h4>DELIVERABLES</h4><p>Promotional content, campaign graphics, ad creatives and social captions.</p></div>
-          <div class="card"><h4>RESULTS</h4><p>Audience engagement and enquiry rates increased by 25%.</p></div>
+          <div class="card"><h4>CHALLENGE</h4><p>Promote immigration services to six language audiences in Ireland, with natural scripts and visuals that are easy to follow.</p></div>
+          <div class="card"><h4>APPROACH</h4><ul class="ticks"><li>Scripts written for each of the six languages</li><li>Clear, visual-led video editing</li><li>A separate ad and lead form for each language</li><li>Creative and budget updates during the campaign</li></ul></div>
+          <div class="card"><h4>DELIVERABLES</h4><p>Six video ads and six lead forms in English, Hindi, Thai, Chinese, Portuguese and Spanish.</p></div>
+          <div class="card"><h4>RESULTS</h4><p>Generated 290 leads in around four weeks, at an average of €5.81 per lead. The top-performing Hindi ad brought in 116 leads at €4.56 each.</p></div>
         </div>
       </div>
     </div>
@@ -590,8 +592,8 @@
    ===================================================================== */
 const MIN_VIEWS = 10000;
 
-// Optional: link to a showreel you've uploaded (YouTube works best). Leave "" to keep the placeholder.
-const SHOWREEL = "";
+// Showreel: a YouTube link, or a video file inside this site (vertical files are shown in a phone-shaped box).
+const SHOWREEL = "videos/showreel.mp4";
 
 const VIDEOS = [
   { url: "https://www.instagram.com/reel/DfmDSk7DegD/", views: 11171, title: "Work Permit Offer - Promo Reel", role: "Concept, script, shoot, edit, motion graphics, captions" },
@@ -658,11 +660,19 @@ function tile(v){
   const rest = list.slice(4,8);
   if (rest.length) more.innerHTML = rest.map(tile).join(''); else more.style.display = 'none';
 
-  const reelSrc = SHOWREEL && embedSrc(SHOWREEL);
-  if (reelSrc) {
-    const box = document.getElementById('showreel');
+  const box = document.getElementById('showreel');
+  if (/\.(mp4|webm|mov)$/i.test(SHOWREEL)) {
     box.classList.add('embed');
-    box.innerHTML = `<iframe src="${reelSrc}" title="Showreel" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    box.innerHTML = `<video src="${esc(SHOWREEL)}" controls playsinline preload="metadata" title="Showreel"></video>`;
+    box.querySelector('video').addEventListener('loadedmetadata', e => {
+      if (e.target.videoHeight > e.target.videoWidth) { box.classList.remove('r169'); box.classList.add('r916','reel-vertical'); }
+    });
+  } else {
+    const reelSrc = SHOWREEL && embedSrc(SHOWREEL);
+    if (reelSrc) {
+      box.classList.add('embed');
+      box.innerHTML = `<iframe src="${reelSrc}" title="Showreel" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    }
   }
 })();
 

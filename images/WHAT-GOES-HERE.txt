@@ -3,7 +3,7 @@ The page shows a grey placeholder until the file exists.
 
 HERO / ABOUT
   profile.jpg (DONE)   - headshot for the top of the page (square or portrait)
-  about.jpg            - a photo of you at work (portrait, 4:5)
+  about.jpg (DONE)     - a photo of you at work (portrait, 4:5)
 
 SOCIAL CREATIVES  (portrait 4:5, e.g. 1080x1350 Instagram size)
   post-1.jpg (DONE)    - Immigration education post
@@ -41,4 +41,4 @@ If a photo is .png or .jpeg, rename it to .jpg or tell Claude and the HTML will 
 VIDEOS do NOT go here. Open index.html, find "const VIDEOS = [" near the bottom,
 and paste one line per video with its link and view count, e.g.
   { url: "https://www.instagram.com/reel/XXXX/", views: 11171, title: "Work Permit Offer", role: "Concept, shoot, edit" },
-Only videos with 10,000+ views are shown. Put a YouTube link in SHOWREEL = "" for the big showreel box.
+Only videos with 10,000+ views are shown. The showreel is videos/showreel.mp4 (DONE). To swap it, replace that file or set SHOWREEL to a YouTube link.
